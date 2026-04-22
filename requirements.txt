@@ -3,7 +3,7 @@ torch>=2.0.0
 torchvision>=0.15.0
 lightning>=2.0.0
 torchmetrics>=0.11.4
-transformers>=4.30.0
+transformers>=5.5.4
 pytorch-metric-learning>=2.0.0
 
 # --------- hydra --------- #
